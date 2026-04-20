@@ -1,0 +1,116 @@
+<section id="products" aria-label="Productes">
+  <h2>Latas — Refrescos artesanals amb sabor local</h2>
+  <p class="subtitle">Ampolles i llaunes en format sostenible. Descobreix els sabors.</p>
+
+  <div class="grid">
+    <!-- Producto -->
+    <a class="product" href="#" title="Lata Roja — 330ml">
+      <picture>
+        <source type="image/avif" srcset="/assets/bottles/lata.roja.sl.avif">
+        <source type="image/webp" srcset="/assets/bottles/lata.roja.sl.webp">
+        <img src="/assets/bottles/lata.roja.sl.jpg" alt="Lata roja artesana — 330 ml">
+      </picture>
+      <div class="info">
+        <strong>Lata Roja</strong>
+        <span>330 ml · Sabor intens</span>
+      </div>
+    </a>
+
+    <a class="product" href="#" title="Lata Turquesa — 330ml">
+      <picture>
+        <source type="image/jpg" srcset="/assets/bottles/lata.turquesa.sl.jpg">
+        <source type="image/webp" srcset="/assets/bottles/lata.turquesa.sl.webp">
+        <img src="/assets/bottles/lata.turquesa.sl.avif" alt="Lata turquesa refrescant — 330 ml">
+      </picture>
+      <div class="info">
+        <strong>Lata Turquesa</strong>
+        <span>330 ml · Refresc tropical</span>
+      </div>
+    </a>
+
+    <a class="product" href="#" title="Lata Morada — 330ml">
+      <picture>
+        <source type="image/jpg" srcset="/assets/bottles/lata.morada.sl.jpg">
+        <source type="image/webp" srcset="/assets/bottles/lata.morada.sl.webp">
+        <img src="/assets/bottles/lata.morada.sl.avif" alt="Lata morada afruitada — 330 ml">
+      </picture>
+      <div class="info">
+        <strong>Lata Morada</strong>
+        <span>330 ml · Fruita del bosc</span>
+      </div>
+    </a>
+
+    <a class="product" href="#" title="Lata Azul — 330ml">
+      <picture>
+        <source type="image/jpg" srcset="/assets/bottles/lata.azul.sl.jpg">
+        <source type="image/webp" srcset="/assets/bottles/lata.azul.sl.webp">
+        <img src="/assets/bottles/lata.azul.sl.avif" alt="Lata blava refrescant — 330 ml">
+      </picture>
+      <div class="info">
+        <strong>Lata Azul</strong>
+        <span>330 ml · Blau refrescant</span>
+      </div>
+    </a>
+  </div>
+
+  <style>
+    #products {
+      max-width: 1100px;
+      margin: auto;
+      padding: 2rem 1rem;
+    }
+
+    #products h2 {
+      font-size: 2rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .subtitle {
+      color: #ffffff;
+      margin-bottom: 2rem;
+    }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2.5rem;
+}
+
+    .product {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+      background: black;
+      border-radius: 12px;
+      overflow: hidden;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .product img {
+      width: 100%;
+      display: block;
+    }
+
+    .info {
+      padding: 0.75rem;
+    }
+
+    .info span {
+      display: block;
+      font-size: 0.9rem;
+      color: #ffffff;
+      margin-top: 0.25rem;
+    }
+
+    .product:hover {
+      transform: translateY(-6px) scale(1.02);
+      box-shadow: 0 18px 40px rgba(0,0,0,0.45);
+    }
+
+    @media (max-width: 1920px) {
+      .grid {
+        gap: 1rem;
+      }
+    }
+  </style>
+</section>

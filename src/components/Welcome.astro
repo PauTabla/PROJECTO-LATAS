@@ -1,0 +1,31 @@
+---
+import astroLogo from '../assets/astro.svg';
+import background from '../assets/background.svg';
+---
+
+<div id="background"></div>
+
+<style>
+  #background {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+
+    /* Fondo oscuro con colores de las latas */
+    background:
+      radial-gradient(circle at 20% 30%, rgba(255, 77, 77, 0.35), transparent 45%),
+      radial-gradient(circle at 80% 20%, rgba(0, 194, 255, 0.35), transparent 45%),
+      radial-gradient(circle at 30% 80%, rgba(124, 58, 237, 0.35), transparent 45%),
+      radial-gradient(circle at 70% 70%, rgba(20, 184, 166, 0.35), transparent 45%),
+      #050505;
+
+    filter: blur(100px);
+  }
+
+  body {
+    margin: 0;
+    font-family: Inter, system-ui, sans-serif;
+    background: #050505;
+    color: #f9fafb;
+  }
+</style>
